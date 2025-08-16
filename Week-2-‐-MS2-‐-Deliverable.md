@@ -73,6 +73,7 @@ In the following document the team is going to show the process of brainstorming
 * The number of bots that make trash post in different applications
 * The presence of fake emails and fake URLs that are spread across the internet
 * Lack of culture around information, around news articles, and how to take the news you read.
+
 To attack these problematics the team has come up with different ideas and classify them in two different ways. Impact (high or low) and effort (high or low). The ideas are as follows: 
 Designing an app with a forum or blog style. This app would be highly interactive with the users. As they can publish and give their opinion about the posts that the community makes. This is the main core of the app. And it is of low effort with high impact.
 The app would include a notification system, these notifications have the purpose of providing the people with tips and inform them about the good practices you could follow to inform yourself well and not fell in the articles trap of summoning an emotion within yourself. We consider this system of medium to low effort and high impact.
@@ -84,6 +85,7 @@ Now we are going to explain the second problem discussed in the brainstorming se
 * The big actors and directors eat and take all the opportunities possible 
 * Lack of connection between studios and the possible candidates for a specific role 
 * God works such as good scripts are lost because they never “see the light”
+
 For these problems the team thought of an application in which everyone can post their work and profile, to facilitate producers that search for fresh ideas that are not necessarily in the big market. As there are stories on social media that get lost and do not get the attention they deserve, this would be the central idea of the app. This idea is low effort and high impact
 This app would count with a grading system of published ideas. This grading system would be run entirely by the community. No “experts” or critics, as this would create the same problem of favoritism, we as a team tend to eradicate. This idea is low effort and high impact.
 
