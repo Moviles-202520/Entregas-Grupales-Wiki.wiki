@@ -27,5 +27,5 @@
 4.
 
 # Journey Maps:
-1.
-2.
+## 1. [User Journey Map #2 Punto Neutro.pdf](https://github.com/user-attachments/files/21804626/User.Journey.Map.2.Punto.Neutro.pdf)
+## 2. 
