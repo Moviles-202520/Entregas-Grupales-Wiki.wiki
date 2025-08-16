@@ -1,5 +1,5 @@
 # List of 4 problems selected:
-**1) Fake/Sensationalism News Prevention**
+1) Fake/Sensationalism News Prevention
 2) Amateur Movie Hub
 3) Aula Sonora
 4) Parking App
