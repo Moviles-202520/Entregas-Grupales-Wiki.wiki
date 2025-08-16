@@ -4,6 +4,10 @@
 3) Aula Sonora
 4) Parking App
 
+# Selected problem:
+Fake/Sensationalism News Prevention
+https://github.com/user-attachments/assets/3d36c9e3-86c2-4bf3-9465-d79c9d5fca35
+
 # Interviews:
 ## 1. José Botello:
 ### Structure:
