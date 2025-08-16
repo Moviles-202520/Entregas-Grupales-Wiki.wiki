@@ -89,5 +89,7 @@ Now we are going to explain the second problem discussed in the brainstorming se
 For these problems the team thought of an application in which everyone can post their work and profile, to facilitate producers that search for fresh ideas that are not necessarily in the big market. As there are stories on social media that get lost and do not get the attention they deserve, this would be the central idea of the app. This idea is low effort and high impact
 This app would count with a grading system of published ideas. This grading system would be run entirely by the community. No “experts” or critics, as this would create the same problem of favoritism, we as a team tend to eradicate. This idea is low effort and high impact.
 
+# Solution Prototype:
+https://github.com/user-attachments/assets/dacaeb42-1fa9-4661-b4bb-5fdea0f2b543
 
 
