@@ -73,7 +73,8 @@ Purpose: Identify possible early adopters for testing and ongoing input.
 
 
 # Journey Maps:
-## 1. [User Journey Map #2 Punto Neutro.pdf](https://github.com/user-attachments/files/21804626/User.Journey.Map.2.Punto.Neutro.pdf)
+## 1. <img width="2510" height="1290" alt="image" src="https://github.com/user-attachments/assets/f2ba74a4-d300-4d83-8d45-39a353a02214" />
+
 ## 2. 
 
 # Brainstorming process:
