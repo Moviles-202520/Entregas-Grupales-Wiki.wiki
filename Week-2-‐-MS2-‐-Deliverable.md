@@ -40,6 +40,36 @@ Purpose: Identify possible early adopters for testing and ongoing input.
 ### Audio: 
 [EntrevistaMiltonMesa.mp3](https://github.com/user-attachments/files/21804604/EntrevistaMiltonMesa.mp3)
 
+### Transcript in English:
+Milton: Hello, how are you? This is for a university project. We are conducting a series of interviews about a problem we’ve noticed that is quite common in modern social media and on the internet, which is the truthfulness and origin of news and posts that appear on social networks. We would like to hear your opinion about this issue.
+First of all, have you ever seen any news, post, or chain messages where you weren’t really sure if they were true?
+
+Carolina: Yes, of course. In fact, when they start talking about the message, they only show part of it and don’t continue, so you end up clicking and then ads or unrelated things appear. What I decided to do was eliminate all those pages and only follow trustworthy news sources like El Tiempo, Caracol, or RCN directly. But still, sometimes massive amounts of suspicious content arrive, and it’s not perfect.
+
+Milton: In those situations, did you forget about the news, talk to someone else about it, or reply to the person who sent it? You tell me that generally you just forget about it and instead focus on reliable sources. Is that correct?
+
+Carolina: Yes, exactly. It’s been a long time now that I only check reliable sources.
+
+Milton: Perfect. And what are the elements that make you feel that information is trustworthy?
+
+Carolina: First, the source it comes from. I trust that. Second, sometimes you hear audio messages where the voice doesn’t seem like the real person’s, or it sounds altered, or sometimes they use robotic-sounding voices. When I notice that, I don’t believe the news or the ad or whatever it is.
+
+Milton: Perfect, thank you. Regarding news, do you prefer them to be neutral or to have some kind of political bias, or should politics be discussed from a more neutral perspective?
+
+Carolina: No, it should be told as it is, and then each listener makes their own decision. I think it’s important to tell the truth above all, regardless of the political group. I’m apolitical, but I want sources that tell the truth about what’s happening and what could put us at risk. In the end, you can applaud the good things, but the situation is so critical that it’s important to know the truth.
+
+Milton: Perfect, thank you. Another question: would you like to use an app where you could join a community, upload content, and have others help by voting and rating that content to give you feedback on how reliable it is, how biased it may be, or whether it represents any danger?
+
+Carolina: Yes. The only thing is that, well, I’m 50-something and at this stage of life I can already tell quite well what is trustworthy and what is not. But it would be interesting—I think it would be interesting.
+
+Milton: Perfect. For example, if you come across a photo, a post, or some content that makes you feel insecure or seems dangerous—like a fake chain message—would you like to be able to post it in that app?
+
+Carolina: Yes. For instance, this year when I turned 57, in June, I got a message saying I had won a little Coca-Cola fridge. I thought “Wow!” but then I wondered, how many units are they giving away? It turned out to be a scam, because when I went to check, they asked for credit card information. I didn’t enter my details. I looked at the comments, and some were like “Yes, it arrived, very nice”—clearly fake comments. Others said “It never came.” That made me afraid, so I didn’t proceed. Later I found out it really was a scam. A friend of mine actually paid, and the fridge never arrived. They never answered him again. Luckily, they didn’t hack his account, but he lost the money. It was a small amount, like 25,000 pesos, but imagine how many people fall for that—that’s a fortune. And how many accounts could they hack through that. That’s why communities like that would be great, for reporting these scams. Yes, I would love that.
+
+Milton: Perfect. Thank you very much for your collaboration in this interview, and I hope you’re doing well.
+
+Carolina: Thank you.
+
 ## 3. Felipe Jaimes:
 ### Structure:
 ### Audio:
