@@ -80,7 +80,8 @@ Purpose: To engage people as a posible testers of our app
 ## 3. Milton Mesa:
 <img width="1530" height="600" alt="image" src="https://github.com/user-attachments/assets/6abf0004-56d5-4bb4-9f15-f101054baa16" />
 
-
+## 4. Thomas Bonnett:
+<img widht="auto" height="auto" alt="image" src="https://github.com/I-Bonnett-I/Imagenes/blob/main/Captura%20de%20pantalla%202025-08-16%20023750.png"/>
 
 
 # Journey Maps:
