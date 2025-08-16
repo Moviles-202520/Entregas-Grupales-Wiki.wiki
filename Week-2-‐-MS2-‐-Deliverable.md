@@ -47,14 +47,14 @@ Purpose: Identify possible early adopters for testing and ongoing input.
 ## 3. Felipe Jaimes:
 ### Structure:
 1. Introduction
--"Hi! I’m Felipe Jaimes, working on an app to help people check if news or messages are trustworthy. Can I ask you 4 quick questions? It’ll take just 5 minutes."
+- "Hi! I’m Felipe Jaimes, working on an app to help people check if news or messages are trustworthy. Can I ask you 4 quick questions? It’ll take just 5 minutes."
 2. Key Questions
--"Where do you usually see news/messages that make you doubt their truth? (e.g., WhatsApp, Twitter, etc.)"
--"When you doubt something, what’s your go-to way to check if it’s true? (e.g., Google, ask a friend, ignore…)"
--"What’s the most frustrating part about verifying information?" (Listen for: "Takes too long," "Hard to find answers," etc.)
--"If an app let you paste a link/message and see crowdsourced ratings on its truthfulness (e.g., ‘90% false’), would you use it? Why/why not?"
+- "Where do you usually see news/messages that make you doubt their truth? (e.g., WhatsApp, Twitter, etc.)"
+- "When you doubt something, what’s your go-to way to check if it’s true? (e.g., Google, ask a friend, ignore…)"
+- "What’s the most frustrating part about verifying information?" (Listen for: "Takes too long," "Hard to find answers," etc.)
+- "If an app let you paste a link/message and see crowdsourced ratings on its truthfulness (e.g., ‘90% false’), would you use it? Why/why not?"
 3. Closing 
--"Thanks! Any final thoughts on how to make such an app useful?"
+- "Thanks! Any final thoughts on how to make such an app useful?"
 ### Audio:
 [InterviewFelipeJaimes (1).mp3](https://github.com/user-attachments/files/21804652/InterviewFelipeJaimes.1.mp3)
 
