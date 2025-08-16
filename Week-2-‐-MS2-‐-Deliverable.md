@@ -7,9 +7,6 @@
 # Selected problem:
 Fake/Sensationalism News Prevention
 
-https://github.com/user-attachments/assets/5c3401da-3a52-4253-99d7-2c172aa40a4e
-
-
 # Interviews:
 ## 1. José Botello:
 ### Structure:
@@ -101,6 +98,5 @@ For these problems the team thought of an application in which everyone can post
 This app would count with a grading system of published ideas. This grading system would be run entirely by the community. No “experts” or critics, as this would create the same problem of favoritism, we as a team tend to eradicate. This idea is low effort and high impact.
 
 # Solution Prototype:
-https://github.com/user-attachments/assets/dacaeb42-1fa9-4661-b4bb-5fdea0f2b543
 
 
