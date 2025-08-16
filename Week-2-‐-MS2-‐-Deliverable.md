@@ -118,4 +118,4 @@ This app would count with a grading system of published ideas. This grading syst
 
 The video due its weight couldn't be uploaded in the wiki. Please click on the link down below
 
-Video
+[Video](https://github.com/Moviles-202520/Entregas-Grupales-Wiki/tree/2b81af575dc44683af77e6469d9998d85b03e831/Video)
