@@ -6,7 +6,9 @@
 
 # Selected problem:
 Fake/Sensationalism News Prevention
-https://github.com/user-attachments/assets/3d36c9e3-86c2-4bf3-9465-d79c9d5fca35
+
+https://github.com/user-attachments/assets/5c3401da-3a52-4253-99d7-2c172aa40a4e
+
 
 # Interviews:
 ## 1. José Botello:
