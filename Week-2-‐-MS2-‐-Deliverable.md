@@ -73,7 +73,7 @@ Purpose: Identify possible early adopters for testing and ongoing input.
 
 
 # Journey Maps:
-## 1. <img width="2510" height="800" alt="image" src="https://github.com/user-attachments/assets/f2ba74a4-d300-4d83-8d45-39a353a02214" />
+## 1. <img width="2510" height="700" alt="image" src="https://github.com/user-attachments/assets/f2ba74a4-d300-4d83-8d45-39a353a02214" />
 
 ## 2. 
 
