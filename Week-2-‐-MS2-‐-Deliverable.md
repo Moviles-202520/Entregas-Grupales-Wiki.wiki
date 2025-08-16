@@ -74,9 +74,10 @@ Purpose: Identify possible early adopters for testing and ongoing input.
 
 
 # Journey Maps:
-## 1. <img width="2510" height="700" alt="image" src="https://github.com/user-attachments/assets/f2ba74a4-d300-4d83-8d45-39a353a02214" />
+## 1. Young Web Surfer:
+<img width="2510" height="700" alt="image" src="https://github.com/user-attachments/assets/f2ba74a4-d300-4d83-8d45-39a353a02214" />
 
-## 2. 
+## 2. White Collar Elder Worker:
 <img width="2501" height="700" alt="image" src="https://github.com/user-attachments/assets/22d0670c-306e-462f-ab78-8be8e45a03a2" />
 
 
