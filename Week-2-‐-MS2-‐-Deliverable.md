@@ -37,6 +37,22 @@ Purpose: Identify possible early adopters for testing and ongoing input.
 ### Audio: 
 [EntrevistaMiltonMesa.mp3](https://github.com/user-attachments/files/21804604/EntrevistaMiltonMesa.mp3)
 
+## 3. Felipe Jaimes:
+### Structure:
+### Audio:
+[InterviewFelipeJaimes (1).mp3](https://github.com/user-attachments/files/21804652/InterviewFelipeJaimes.1.mp3)
+
+## 4. Samuel Ramírez:
+### Structure: 
+### Audio:
+[InerviewOne.mp3](https://github.com/user-attachments/files/21804653/InerviewOne.mp3)
+
+## 5. Thomas Bonnett:
+### Structure:
+### Audio: 
+[Entrevista_ThomasBonnett.mp3](https://github.com/user-attachments/files/21804658/Entrevista_ThomasBonnett.mp3)
+
+
 # Insights and Situations:
 ## 1. José Botello:
 <img width="1011" height="585" alt="Complete Situations" src="https://github.com/user-attachments/assets/362187a0-a83d-4830-9a80-601249763c0c" />
