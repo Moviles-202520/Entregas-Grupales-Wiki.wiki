@@ -56,6 +56,16 @@ Purpose: Identify possible early adopters for testing and ongoing input.
 
 ## 5. Thomas Bonnett:
 ### Structure:
+- What are you studying At Los Andes?
+Purpose: To identify if the person has knowledge about the design process of an app and how it can affect its ideas.
+- How old are you?
+Purpose: To understand its interest and the stage of life she is in at the moment.
+- Do you think that the media publish sensationalist news or news based on a special political ideology?
+Purpose: To begin to develop the main idea of my hypothesis about political news
+- How do you think these issues could be improved, or maybe we can make a better post in social media to inform people?
+Purpose: To obtain information about the key features that the app must have
+- would you use on mobile app that includes all these features that you are mentioned?
+Purpose: To engage people as a posible testers of our app
 ### Audio: 
 [Entrevista_ThomasBonnett.mp3](https://github.com/user-attachments/files/21804658/Entrevista_ThomasBonnett.mp3)
 
