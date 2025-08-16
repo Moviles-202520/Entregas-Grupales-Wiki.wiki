@@ -8,7 +8,7 @@
 Fake/Sensationalism News Prevention
 
 # Interviews:
-## 1. José Botello:
+## 1. Jose Botello:
 ### Structure:
 - Have you ever seen news or messages you weren’t sure were true? What did you do?
 Purpose: To identify if the person has faced the problem the app aims to solve and understand their current reaction to misinformation.
@@ -71,7 +71,7 @@ Purpose: To engage people as a posible testers of our app
 
 
 # Insights and Situations:
-## 1. José Botello:
+## 1. Jose Botello:
 <img width="1011" height="585" alt="Complete Situations" src="https://github.com/user-attachments/assets/362187a0-a83d-4830-9a80-601249763c0c" />
 
 ## 2. Felipe Jaimes:
