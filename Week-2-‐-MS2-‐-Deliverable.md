@@ -66,6 +66,10 @@ Purpose: Identify possible early adopters for testing and ongoing input.
 ## 2. Felipe Jaimes:
 <img width="786" height="471" alt="Situations Felipe Jaimes Interview" src="https://github.com/user-attachments/assets/22eed357-9fc1-4004-af68-0baeda4c1404" />
 
+## 3. Milton Mesa:
+<img width="1530" height="898" alt="image" src="https://github.com/user-attachments/assets/6abf0004-56d5-4bb4-9f15-f101054baa16" />
+
+
 
 
 # Journey Maps:
