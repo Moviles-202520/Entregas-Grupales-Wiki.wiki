@@ -116,4 +116,6 @@ This app would count with a grading system of published ideas. This grading syst
 
 # Solution Prototype:
 
+The video due its weight couldn't be uploaded in the wiki. Please click on the link down below
 
+Video
