@@ -73,6 +73,8 @@ Purpose: Identify possible early adopters for testing and ongoing input.
 ## 1. <img width="2510" height="700" alt="image" src="https://github.com/user-attachments/assets/f2ba74a4-d300-4d83-8d45-39a353a02214" />
 
 ## 2. 
+<img width="2501" height="700" alt="image" src="https://github.com/user-attachments/assets/22d0670c-306e-462f-ab78-8be8e45a03a2" />
+
 
 # Brainstorming process:
 In the following document the team is going to show the process of brainstorming that was carried out on Wednesday 13th of August. There were two ideas discussed in the process of brainstorming. The first one was associated with a news portal, we as a team identified a problem with different information that floods the internet. This information can be related to news articles, chains on social media, social media posts, text messages, etc. Some of the problems we identified as a team are:
