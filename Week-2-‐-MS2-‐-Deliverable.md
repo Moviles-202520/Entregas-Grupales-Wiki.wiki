@@ -20,11 +20,12 @@
 [EntrevistaMiltonMesa.mp3](https://github.com/user-attachments/files/21804604/EntrevistaMiltonMesa.mp3)
 
 # Insights and Situations:
+## 1. José Botello:
+<img width="1011" height="585" alt="Complete Situations" src="https://github.com/user-attachments/assets/362187a0-a83d-4830-9a80-601249763c0c" />
+## 2. Felipe Jaimes:
+<img width="786" height="471" alt="Situations Felipe Jaimes Interview" src="https://github.com/user-attachments/assets/22eed357-9fc1-4004-af68-0baeda4c1404" />
 
-1. 
-2.
-3.
-4.
+
 
 # Journey Maps:
 ## 1. [User Journey Map #2 Punto Neutro.pdf](https://github.com/user-attachments/files/21804626/User.Journey.Map.2.Punto.Neutro.pdf)
